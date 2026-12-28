@@ -1,0 +1,189 @@
+<!doctype html><html lang="es-CL"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Servicios Integrales · Cinco propuestas</title><style>@font-face{font-family:Hanken;src:url(assets/fonts/hanken-grotesk-latin.woff2) format('woff2');font-weight:400 800;font-style:normal;font-display:swap}
+*{box-sizing:border-box;font-style:normal}
+html,body,h1,h2,p{margin:0}
+body{font:500 16px/1.42 Hanken,sans-serif;--ink:#19222a;color:var(--ink);background:#f3f4f3}
+body,button{font-synthesis:none}
+[hidden]{display:none!important}
+button,a{font:inherit;cursor:pointer;border:0;text-decoration:none;color:inherit;background:none;padding:0}
+button:focus-visible,a:focus-visible{outline:3px solid #006dbf;outline-offset:4px}
+#compare{width:min(92%,1710px);margin:auto;padding:clamp(48px,9vh,128px) 0 32px}
+header,footer,section,.devices,.devices button,.strip,.picker,.tools,.strip button,.pop,.details,.arrow{display:flex;align-items:center}
+header{gap:20px;padding-bottom:clamp(36px,6vh,90px)}
+.strokes{display:flex;gap:5px;align-items:center;height:56px;transform:skewY(-15deg)}
+.strokes i{width:13px;height:100%;background:#007d72;border-radius:1px}
+.strokes i+i{background:#f1bc37}.strokes i:last-child{background:#e4612d}
+h1{font-size:clamp(39px,3.5vw,66px);font-weight:760;letter-spacing:-.041em;line-height:1.06}
+header p{font-size:clamp(17px,1.25vw,21px);margin-top:6px;color:#47535b}
+.devices{background:#e2e5e5;gap:3px;padding:4px;border-radius:10px}
+.big{margin-left:auto}
+.devices button{border-radius:7px;gap:9px;font-weight:650;font-size:15px;padding:0 15px;min-height:42px;justify-content:center;transition:background .2s}
+.devices button[aria-pressed=true]{background:white;box-shadow:0 2px 5px #1111}
+.devices button:hover{background:#ffffffbf}
+section{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,1.7vw,36px);align-items:start}
+.sample{width:100%;text-align:left}
+.canvas{width:100%;border:1px solid #cbd2d5;aspect-ratio:1.5;background:#e3e6e7;border-radius:10px;overflow:hidden;box-shadow:0 7px 20px #21303909;transition:box-shadow .25s,transform .25s}
+.canvas img{width:100%;height:100%;object-fit:contain;display:block}
+.canvas .phone,.mobile .wide{display:none}
+.mobile .canvas{aspect-ratio:auto;height:clamp(340px,54vh,600px);padding:12px;background:#e7e9e9}
+.mobile .phone{display:block;border-radius:14px;width:auto;max-width:100%;margin:auto;height:100%}
+.sample:hover .canvas{box-shadow:0 12px 22px #21303920;transform:translateY(-4px)}
+.details{gap:13px;margin-top:23px;line-height:1.13}
+.number{font-variant-numeric:tabular-nums;font-weight:580;color:#56626b;font-size:18px}
+h2{font-weight:730;font-size:clamp(23px,1.9vw,35px);letter-spacing:-.032em}
+.arrow{justify-content:center;border-radius:50%;width:41px;height:41px;border:1px solid #aab4ba;margin-left:auto;transition:color .2s,background .2s}
+.sample:hover .arrow{color:white;background:var(--ink);border-color:var(--ink)}
+.sample p{font-size:clamp(16px,1.13vw,20px);color:#46525a;max-width:45ch;line-height:1.46;margin:9px 5% 0 0}
+footer{border-top:1px solid #c8ced1;margin-top:clamp(44px,7vh,96px);padding-top:22px;justify-content:space-between;color:#52606b;font-size:15px;gap:15px}
+#stage{position:fixed;inset:0;display:flex;flex-direction:column;background:#e6e9ea}
+.strip{position:relative;z-index:1;justify-content:space-between;gap:20px;min-height:58px;padding:6px 1.5vw;background:white;box-shadow:0 1px 0 #131c2220;font-size:15px;line-height:1.22}
+.picker{gap:6px}.strip button,.pop{min-height:42px;gap:9px;padding-inline:14px;border-radius:7px;font-weight:640}
+.picker button[aria-pressed=true]{background:var(--ink);color:white}.strip button:not([aria-pressed=true]):hover,.pop:hover{background:#e9ecee}
+.strip .devices{padding:0;gap:0;background:none}.devices.small span{display:none}.strip .small button,.pop{width:44px;justify-content:center;padding:0}
+.small button[aria-pressed=true]{box-shadow:none;background:#e7ecee}
+.pop{margin-left:8px}
+#mount{flex:1;min-height:0;display:flex;align-items:center;justify-content:center}
+iframe{display:block;width:100%;height:100%;border:0;background:white}
+.mobile iframe{width:min(390px,100%);height:min(844px,100%);box-shadow:0 12px 30px #2224}
+@media(max-width:1010px){
+ .picker button span{display:none}.picker button{min-width:46px;justify-content:center}
+ .sample p{margin-right:0}.details{gap:9px;margin-top:18px}.number{font-size:16px}
+ .arrow{width:32px;height:32px}.arrow svg{width:17px}
+}
+@media(max-width:850px){
+ #compare{max-width:630px;padding-top:40px}header{padding-bottom:32px}
+ section{grid-template-columns:1fr;gap:44px}
+ .sample p{max-width:64ch}
+ footer{display:block}footer span{display:block;margin-bottom:7px}
+ .big span{display:none}.big button{padding-inline:12px}
+ .strokes{height:41px;gap:3px}.strokes i{width:9px}h1{font-size:32px}
+ header{gap:14px}header p{font-size:15px}
+}
+@media(max-width:600px){
+ .strip{gap:5px;min-height:54px}.strip .return{padding-inline:10px}.return span{display:none}
+ .strip .small{display:none}.picker{gap:3px}
+ .pop{margin-left:0}.strip .picker button{padding-inline:10px}
+ .big{display:none}
+ #compare{padding-top:32px;width:90%}header{gap:10px;padding-bottom:26px}h1{font-size:clamp(25px,7vw,34px)}
+ header p{font-size:14px}.strokes{height:36px}.strokes i{width:8px}
+ .details{margin-top:14px}.sample p{margin-top:5px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Comparación de las cinco alternativas */
+#compare{max-width:1420px;padding-top:clamp(24px,4.3vh,68px)}
+header{padding-bottom:clamp(28px,3.7vh,60px)}
+header h1{font-size:clamp(34px,3.25vw,58px)}
+.details{margin-top:14px}
+.sample h2{font-size:clamp(22px,1.8vw,28px)}
+.sample p{font-size:16px;margin:6px 0 0}
+.arrow{height:34px;width:34px;flex:none}
+section{gap:clamp(25px,3.5vw,48px) 2vw}
+footer{margin-top:36px}
+html:has(#stage:not([hidden])){overflow:hidden}
+@media(min-width:1051px){
+ section{grid-template-columns:repeat(6,minmax(0,1fr))}
+ .sample{grid-column:span 2}
+ .sample:nth-child(4){grid-column:2/span 2}
+ .mobile section{grid-template-columns:repeat(5,minmax(0,1fr));column-gap:1.35vw}
+ .mobile .sample,.mobile .sample:nth-child(4){grid-column:auto}
+ .mobile .canvas{height:auto;aspect-ratio:390 / 844;background:none;padding:0;border:0}
+ .mobile .phone{width:100%}
+ .mobile .sample p{font-size:15px}
+ .mobile .sample h2{font-size:clamp(19px,1.42vw,23px)}
+ .mobile .details{gap:9px}
+ .mobile .arrow{display:none}
+}
+@media(max-width:1310px){
+ .picker button span{display:none}.picker button{min-width:48px;justify-content:center}
+}
+@media(min-width:740px) and (max-width:1050px){
+ #compare{max-width:970px}
+ section{grid-template-columns:1fr 1fr;column-gap:24px;row-gap:40px}
+ .mobile .canvas{height:480px}
+}
+@media(max-width:739px){
+ .strip{gap:4px;padding-inline:6px}.return span{display:none}
+ .strip button,.strip .return{padding-inline:10px}
+ .picker button{min-width:42px}.picker{gap:3px}
+ section{gap:29px}.details{margin-top:12px}.sample p{font-size:15px}
+ footer{font-size:14px}
+}
+@media(max-width:600px){
+ .strip{gap:3px}.picker{flex:1;justify-content:space-evenly}
+ .strip .return,.strip .pop{padding:0;width:40px;justify-content:center}
+ .strip .picker button{min-width:42px;padding-inline:5px}
+ .strip .picker{gap:2px}
+ header{padding-bottom:24px}header h1{font-size:clamp(24px,6.7vw,36px)}
+ .sample{display:grid;grid-template-columns:minmax(104px,33%) minmax(0,1fr);gap:12px 19px;align-items:center}
+ .canvas,.mobile .canvas{grid-area:1/1/3/2;aspect-ratio:390 / 844;height:auto;padding:0}
+ .canvas .wide{display:none}.canvas .phone{display:block}
+ .details{margin:0;align-self:end;align-items:baseline;flex-wrap:wrap;gap:8px}
+ .sample h2{font-size:clamp(19px,5vw,28px)}
+ .sample .number{font-size:15px}
+ .sample p{align-self:start;margin:0;line-height:1.38}
+ .arrow{display:flex;width:100%;height:24px;justify-content:flex-start;border:0;font-size:14px;color:#02695f;gap:6px;font-weight:700}
+ .arrow:before{content:'Abrir boceto'}
+ .sample:hover .arrow{background:none;color:#02695f}
+ .sample .canvas,.sample .phone{border-radius:7px}
+}
+@media(max-width:360px){
+ .strip .picker button{min-width:39px;font-size:14px}
+ .strip .return,.strip .pop{width:36px}
+ .sample{grid-template-columns:33% minmax(0,1fr);gap:10px 14px}
+ .sample h2,.sample .number{font-size:17px}.sample p{font-size:14px}
+}</style>
+<meta name="description" content="Cinco propuestas de sitio web para Piedras Mágicas, Electraseg y Francor. Explora las versiones de escritorio y celular."><meta property="og:type" content="website"><meta property="og:locale" content="es_CL">
+<meta property="og:title" content="Servicios Integrales · Cinco propuestas"><meta property="og:description" content="Cinco propuestas de sitio web para Piedras Mágicas, Electraseg y Francor. Explora las versiones de escritorio y celular.">
+<meta property="og:url" content="https://mattt1r2.github.io/servicios-integrales-demo/"><meta property="og:image" content="https://mattt1r2.github.io/servicios-integrales-demo/presentacion.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Servicios Integrales, cinco propuestas para celular">
+<meta name="twitter:card" content="summary_large_image"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="icon" href="icono.svg" type="image/svg+xml"></head><body><main id="compare">
+<header><div class="strokes" aria-hidden="true"><i></i><i></i><i></i></div><div><h1>Servicios Integrales</h1><p>Piedras Mágicas, Electraseg y Francor</p></div><div class="devices big" role="group" aria-label="Tamaño de pantalla"><button data-mode="wide" aria-pressed="true" aria-label="Vista de escritorio" title="Vista de escritorio"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M12 17v4m-5 0h10"/></svg><span>Escritorio</span></button><button data-mode="mobile" aria-pressed="false" aria-label="Vista de celular" title="Vista de celular"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="6" y="1.5" width="12" height="21" rx="2"/><path d="M11 19h2"/></svg><span>Celular</span></button></div></header>
+<section aria-label="Bocetos navegables">
+<button class="sample" data-show="0"><div class="canvas"><img class="wide" src="vistas/01-grupo-wide.webp" alt=""><img class="phone" src="vistas/01-grupo-mobile.webp" alt=""></div><div class="details"><b class="number">01</b><h2>En conjunto</h2><span class="arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span></div><p>Conoce las tres empresas y cómo se complementan en un proyecto.</p></button><button class="sample" data-show="1"><div class="canvas"><img class="wide" src="vistas/02-maule-wide.webp" alt=""><img class="phone" src="vistas/02-maule-mobile.webp" alt=""></div><div class="details"><b class="number">02</b><h2>Maule</h2><span class="arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span></div><p>Toca el nombre de una empresa para ver sus servicios en la misma página.</p></button><button class="sample" data-show="2"><div class="canvas"><img class="wide" src="vistas/03-oficios-wide.webp" alt=""><img class="phone" src="vistas/03-oficios-mobile.webp" alt=""></div><div class="details"><b class="number">03</b><h2>Por especialidad</h2><span class="arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span></div><p>Explora los tres oficios y amplía las fotos del mosaico de trabajos.</p></button><button class="sample" data-show="3"><div class="canvas"><img class="wide" src="vistas/04-terreno-wide.webp" alt=""><img class="phone" src="vistas/04-terreno-mobile.webp" alt=""></div><div class="details"><b class="number">04</b><h2>En terreno</h2><span class="arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span></div><p>Recorre trabajos reales a pantalla completa y consulta los servicios por empresa.</p></button><button class="sample" data-show="4"><div class="canvas"><img class="wide" src="vistas/05-guia-wide.webp" alt=""><img class="phone" src="vistas/05-guia-mobile.webp" alt=""></div><div class="details"><b class="number">05</b><h2>Todos los servicios</h2><span class="arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span></div><p>Compara las 18 líneas de servicio de las tres empresas y abre los detalles de cada una.</p></button>
+</section><footer><span>Selecciona una propuesta para navegarla.</span><span>Contacto directo por WhatsApp e Instagram.</span></footer></main>
+<div id="stage" hidden><div class="strip"><button class="return" aria-label="Volver a las cinco propuestas"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg><span>Comparar</span></button><div class="picker" role="group" aria-label="Cambiar de propuesta"><button data-show="0" aria-label="Propuesta 1. En conjunto">01<span>En conjunto</span></button><button data-show="1" aria-label="Propuesta 2. Maule">02<span>Maule</span></button><button data-show="2" aria-label="Propuesta 3. Por especialidad">03<span>Por especialidad</span></button><button data-show="3" aria-label="Propuesta 4. En terreno">04<span>En terreno</span></button><button data-show="4" aria-label="Propuesta 5. Todos los servicios">05<span>Todos los servicios</span></button></div><div class="tools"><div class="devices small" role="group" aria-label="Tamaño de pantalla"><button data-mode="wide" aria-pressed="true" aria-label="Vista de escritorio" title="Vista de escritorio"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M12 17v4m-5 0h10"/></svg><span>Escritorio</span></button><button data-mode="mobile" aria-pressed="false" aria-label="Vista de celular" title="Vista de celular"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="6" y="1.5" width="12" height="21" rx="2"/><path d="M11 19h2"/></svg><span>Celular</span></button></div><a class="pop" aria-label="Abrir boceto en una pestaña nueva" title="Abrir en una pestaña nueva" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M13 4h7v7M20 4l-9 9M9 5H5a1 1 0 0 0-1 1v13a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1v-5"/></svg></a></div></div><div id="mount"></div></div>
+<script>
+const $=q=>document.querySelector(q),all=q=>Array.from(document.querySelectorAll(q))
+const titles=["En conjunto","Maule","Por especialidad","En terreno","Todos los servicios"],names=["01-grupo","02-maule","03-oficios","04-terreno","05-guia"]
+const mount=$('#mount'),stage=$('#stage'),gallery=$('#compare')
+const urls=[],frames=[]
+let current=-1
+function show(i){
+ if(!urls[i]){
+  urls[i]=names[i]+'.html'
+  const frame=document.createElement('iframe')
+  frame.title=titles[i]+' · Servicios Integrales'
+  frame.src=urls[i]
+  frames[i]=frame
+  mount.appendChild(frame)
+ }
+ frames.forEach((item,n)=>item.hidden=n!==i)
+ current=i
+ gallery.hidden=true;stage.hidden=false
+ all('.picker button').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.show===i)))
+ $('.pop').href=urls[i]
+ $('.picker button[aria-pressed=true]').focus({preventScroll:true})
+}
+for(const b of all('[data-show]'))b.addEventListener('click',()=>{
+ const i=+b.dataset.show
+ if(location.hash==='#0'+(i+1))show(i)
+ else location.hash='0'+(i+1)
+})
+$('.return').addEventListener('click',()=>{
+ history.replaceState(null,'',location.pathname+location.search)
+ showIndex()
+})
+function showIndex(){
+ stage.hidden=true;gallery.hidden=false
+ all('.sample')[current]?.focus()
+}
+all('[data-mode]').forEach(b=>b.addEventListener('click',()=>{
+ document.body.classList.toggle('mobile',b.dataset.mode==='mobile')
+ all('[data-mode]').forEach(a=>a.setAttribute('aria-pressed',String(a.dataset.mode===b.dataset.mode)))
+}))
+
+function route(){const match=location.hash.match(/^#0([1-5])$/);if(match)show(Number(match[1])-1);else if(!stage.hidden)showIndex()}
+window.addEventListener('hashchange',route);route()
+</script></body></html>

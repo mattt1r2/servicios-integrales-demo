@@ -1,0 +1,102 @@
+@font-face{font-family:'Bricolage Grotesque';src:url('assets/fonts/bricolage-grotesque-latin.woff2') format('woff2');font-weight:400 800;font-display:swap}
+.guia{--head:'Bricolage Grotesque',sans-serif;--ink:#0c2046;--body:#3e5371;--base:#0b204b;--paper:#e8f1ff;--accent:#174ed9;--button:#174ed9;--hover:#10308a;--focus:#983200;--gutter:6vw;--size:1360px;--line:#c4d1e7;--r:40px;--light:#a9d3ff}
+
+.guia .sitehead{background:var(--paper)}
+.guia .wordmark svg{color:var(--accent)}
+.guia .mast{font-weight:650}
+.guia .primary a:hover{color:var(--accent)}
+.directory{padding:clamp(35px,3.65vw,70px) 0 clamp(58px,5.6vw,100px);background:linear-gradient(to bottom,var(--paper) 0,var(--paper) clamp(212px,20vw,336px),#fff clamp(212px,20vw,336px))}
+.directory-title{display:flex;align-items:center;justify-content:space-between;gap:4%;margin-bottom:clamp(32px,3.15vw,56px)}
+.directory-title h1{font-size:clamp(52px,5.15vw,84px);line-height:1;letter-spacing:-.039em;font-weight:780}
+.directory-title h1 span{color:var(--accent)}
+.directory-title p{font-size:clamp(17px,1.26vw,21px);line-height:1.42;width:35%;color:#30486c}
+.shortcuts{display:none}
+.companies{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,2.25vw,38px);align-items:start}
+.company{scroll-margin-top:12px}
+.company:focus{outline:none}
+.company-head{position:relative;display:flex;align-items:end;justify-content:flex-start;width:100%;aspect-ratio:1.78;min-height:194px;isolation:isolate;border-radius:20px;overflow:hidden;color:#fff;background:#142d53}
+.cover,.company-head:after{position:absolute;inset:0;z-index:-1;width:100%;height:100%;object-fit:cover}
+.company-head:after{content:'';background:linear-gradient(to top,rgba(3,18,46,.96),rgba(4,21,48,.7) 26%,rgba(3,22,53,.15) 65%,transparent 100%)}
+.cover{object-position:50% 44%;transition:transform .8s var(--ease)}
+#electraseg .cover{object-position:43% 60%}
+#francor .cover{object-position:54% 62%}
+.company:hover .cover,.company:focus-within .cover{transform:scale(1.045)}
+.firm-info{display:flex;align-items:center;gap:clamp(11px,1.05vw,20px);padding:clamp(16px,1.52vw,26px)}
+.firm-info .seal{width:clamp(48px,4.3vw,68px);height:auto;border:2px solid #fff}
+.firm-info h2{font-size:clamp(23px,2.1vw,36px);font-weight:710;line-height:1.03;letter-spacing:-.026em}
+.firm-info p{color:#fff;margin-top:6px;line-height:1.2;font-size:clamp(15px,1.08vw,18px)}
+.accordion{padding:12px 5px 0}
+.accordion details{border-bottom:1px solid var(--line)}
+.accordion details[open]{border-color:var(--accent)}
+.accordion summary{min-height:clamp(58px,4.35vw,78px);display:flex;align-items:center;justify-content:space-between;gap:13px;padding-block:13px;font:650 clamp(17px,1.34vw,22px)/1.18 var(--head);letter-spacing:-.017em;transition:color .2s}
+.accordion summary .ico{width:19px;height:19px;stroke-width:2;color:var(--accent);transition:transform .32s var(--ease)}
+.accordion details:is([open],:hover) summary{color:var(--accent)}
+.accordion details[open] summary .ico{transform:rotate(45deg)}
+.definition{padding:0 12px 16px 0}
+.definition p{font-size:16px;line-height:1.47}
+.accordion .line-action{display:inline-flex;min-height:44px;margin-top:8px;gap:8px;font-size:16px;color:var(--accent);font-weight:670}
+.guia .numbers{--data-bg:var(--accent);--data-ink:white;--digits:#fff}
+.guia .portfolio{--work-back:#fff;--thumb-radius:18px;--edge:#a8b6ce}
+.guia .portfolio h2{font-size:clamp(34px,4vw,68px)}
+.guia .project-name{font-weight:700}
+.guia .contact{--paper:#e7f0ff}
+@media(min-width:881px) and (max-width:1190px){
+ .guia{--gutter:4.5vw}
+ .directory-title h1{font-size:5.24vw}
+ .directory-title p{width:40%;font-size:16px}
+ .companies{gap:2vw}
+ .firm-info{padding:16px 12px;gap:10px}
+ .firm-info .seal{width:43px}
+ .firm-info h2{font-size:2.2vw}
+ .firm-info p{font-size:14px;text-wrap:balance}
+ .accordion{padding-inline:0}
+ .accordion summary{gap:8px;padding-block:10px;min-height:62px}
+}
+@media(max-width:880px){
+ .directory{background:linear-gradient(var(--paper) 0,var(--paper) 386px,white 386px);padding-top:28px}
+ .directory-title{display:block;text-align:center;margin-bottom:25px}
+ .directory-title h1{font-size:clamp(40px,7vw,60px)}
+ .directory-title p{margin:15px auto 0;width:min(100%,46ch);text-wrap:balance;font-size:17px;line-height:1.4}
+ .shortcuts{display:grid;grid-template-columns:repeat(3,1fr);margin:0 auto 30px;max-width:560px;gap:10px}
+ .shortcuts a{display:flex;flex-direction:column;align-items:center;gap:9px;font-weight:680;font-size:16px;line-height:1.14;text-align:center}
+ .shortcuts .seal{width:55px;height:55px}
+ .shortcuts a:hover{color:var(--accent);text-decoration:underline}
+ .companies{display:block;max-width:660px;margin:auto}
+ .company+.company{margin-top:40px}
+ .company-head{aspect-ratio:2.1;min-height:160px}
+ .firm-info{gap:14px;padding:20px}
+ .firm-info h2{font-size:clamp(25px,4.8vw,34px)}
+ .firm-info .seal{display:none}
+ .firm-info p{font-size:16px;margin-top:4px}
+ .accordion{padding:6px 1px 0}
+ .accordion summary{font-size:18px;min-height:56px}
+}
+@media(max-width:520px){
+ .guia{--gutter:5vw}
+ .directory{padding-top:21px}
+ .directory-title h1{font-size:clamp(39px,10vw,49px);line-height:1.02}
+ .directory-title h1 span{display:block}
+ .directory-title p{font-size:16px;max-width:36ch}
+ .shortcuts a{font-size:15px}
+ .shortcuts .seal{width:49px;height:49px}
+ .company-head{aspect-ratio:1.93;border-radius:16px}
+ .accordion summary{font-size:17px;gap:12px}
+ .guia .portfolio h2{font-size:clamp(29px,8.25vw,38px)}
+}
+@media(max-width:360px){
+ .shortcuts{gap:5px}.shortcuts a{font-size:14px}
+ .accordion summary{font-size:16px}
+ .firm-info{padding:16px}
+}
+/* El índice completo también debe caber en un portátil. */
+@media(min-width:1050px) and (max-height:895px){
+ .guia .mast{min-height:clamp(70px,9.8vh,84px)}
+ .directory{padding-top:clamp(20px,3.5vh,36px);background:linear-gradient(var(--paper) 0,var(--paper) 35vh,#fff 35vh)}
+ .directory-title{margin-bottom:clamp(24px,3.8vh,35px)}
+ .directory-title h1{font-size:clamp(52px,min(5vw,8.45vh),72px)}
+ .directory-title p{width:38%;font-size:17px}
+ .company-head{aspect-ratio:auto;height:clamp(162px,24vh,224px);min-height:0}
+ .firm-info{padding:clamp(14px,2vh,22px) clamp(15px,1.5vw,24px)}
+ .accordion{padding-top:7px}
+ .accordion summary{min-height:clamp(48px,6.82vh,60px);font-size:clamp(17px,1.33vw,21px);padding-block:9px}
+}

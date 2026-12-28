@@ -1,0 +1,83 @@
+/* Movimiento de las fotografías y las líneas de actividad */
+.timebar{overflow:hidden;height:3px;display:block;pointer-events:none;width:100%;background:#fff7}
+.timebar span{display:block;width:100%;height:100%;transform:scaleX(0);transform-origin:left;background:currentColor}
+.carousel:focus-visible{outline-offset:-4px}
+.carousel img,.viewer-img img{-webkit-user-drag:none;user-select:none}
+.hero,.triptych,.exhibit,.cinema,.portfolio-grid,.viewer-img,.reel-entry,.project-btn,.portrait,.show-project,.film-actions a{touch-action:pan-y pinch-zoom}
+.exhibit,.portfolio-grid{cursor:grab}
+.exhibit:active,.portfolio-grid:active{cursor:grabbing}
+.viewer-box{position:relative;padding-top:18px}
+.viewer-top{position:absolute;display:block;z-index:1;top:28px;right:clamp(15px,3.4vw,55px);padding:0}
+.viewer-top .dismiss{color:white;background:#061723c9;border-color:#ffffffb3}
+.viewer-top .dismiss:hover{background:#fff;color:#162432}
+.viewer-img{width:100%;cursor:pointer}
+@media(max-width:680px){.viewer-box{padding-top:0}.viewer-top{top:10px;right:10px}.viewer-img{width:calc(100% + 32px)}}
+.portfolio.carousel .project-name{min-height:2.38em}
+.portfolio.carousel .project{animation:sweep-in .5s var(--ease)}
+.portfolio.carousel .project:nth-of-type(3n+2){animation-duration:.62s}
+.portfolio.carousel .project:nth-of-type(3n){animation-duration:.74s}
+@keyframes sweep-in{from{opacity:.65;transform:translateX(18px);clip-path:inset(0 8% 0 0)}to{opacity:1;transform:none;clip-path:inset(0)}}
+@keyframes enlarge-view{from{transform:scale(.983);opacity:.6}}
+.viewer-img img{animation:enlarge-view .35s var(--ease)}
+@keyframes reveal-panel{from{opacity:0;transform:translateY(-6px)}}
+details[open] .readout,.accordion details[open]>div,.services-film article:not([hidden]){animation:reveal-panel .32s var(--ease)}
+summary{list-style:none}
+summary::-webkit-details-marker{display:none}
+html:has(.maule){scrollbar-color:#c52716 #fff4e9}
+html:has(.terreno){scrollbar-color:#4a6259 #e9eee8}
+html:has(.guia){scrollbar-color:#2858dd #eef5ff}
+.numbers{color:var(--data-ink,var(--ink));background:var(--data-bg,var(--paper))}
+.totals{display:flex;justify-content:space-between;align-items:center;column-gap:20px;padding-block:clamp(36px,4vw,74px)}
+.totals p{display:flex;align-items:center;gap:clamp(12px,1.45vw,35px);color:inherit;font:610 clamp(17px,1.42vw,26px)/1.17 var(--head);letter-spacing:-.023em}
+.totals strong{font:800 clamp(56px,6vw,96px)/1 var(--head);font-variant-numeric:tabular-nums;letter-spacing:-.04em;color:var(--digits,var(--accent))}
+.totals span{max-width:11ch}
+@media(min-width:751px){.totals p:not(:first-child) strong{min-width:1.14em;text-align:right}}
+.totals p:last-of-type span{max-width:20ch}
+.totals small{display:block;font:540 .77em/1.22 'Hanken Grotesk',sans-serif;margin-top:4px;letter-spacing:0;font-variant-numeric:tabular-nums}
+.totals p+p:before{content:'';margin-right:clamp(0px,4.5vw,74px);width:1px;height:60px;background:currentColor;opacity:.24}
+.hero .scene,.triptych .plate,.take{opacity:0;transition:opacity .96s ease}
+.hero .scene.current,.triptych .plate.current,.take.current{opacity:1}
+.hero .scene.next{object-position:75% 38%}
+.grupo .numbers{--data-bg:white}
+.grupo .totals{border-bottom:1px solid var(--line);padding:clamp(42px,4.5vw,80px) 2% clamp(35px,3.2vw,60px)}
+.grupo .cases{padding-top:clamp(58px,5vw,96px)}
+.grupo .casephotos img:not([hidden]){animation:pan-in .6s var(--ease)}
+@keyframes pan-in{from{transform:scale(1.04);opacity:.75}}
+.triptych{position:relative}
+.triptych .doc-photo{object-position:center 48%}
+.triptych .portrait:nth-child(2) .doc-photo{object-position:36% 50%}
+.oficios .numbers{--data-bg:var(--base);--data-ink:#fff;--digits:#ff7946}
+.oficios .totals{padding-block:clamp(30px,3vw,60px)}
+.oficios .totals strong{font-size:clamp(52px,5.2vw,92px)}
+@media(min-width:1000px) and (prefers-reduced-motion:no-preference){
+ .hero .scene.current,.triptych .plate.current,.take.current img{animation:camera 8.5s ease-out both}
+ .hero:not(.running) .scene.current,.triptych:not(.running) .plate.current,.cinema:not(.running) .take.current img{animation-play-state:paused}
+ @keyframes camera{from{scale:1.044}to{scale:1}}
+}
+@media(max-width:970px){
+ .totals p+p:before{margin-right:8px;height:48px}
+ .totals p{font-size:16px}
+ .totals{column-gap:16px}
+ .totals p:last-of-type span{max-width:16ch}
+}
+@media(max-width:750px){
+ .totals{display:grid;grid-template-columns:1fr 1fr 1.35fr;gap:8px;align-items:start}
+ .totals p{display:block;text-align:center;font-size:clamp(14px,3.35vw,17px);line-height:1.24}
+ .totals p+p:before{display:none}
+ .totals p strong,.oficios .totals p strong{font-size:clamp(39px,10.4vw,56px);display:block}
+ .totals p span{display:block;max-width:11ch;margin:8px auto 0;text-wrap:balance}
+ .totals p:last-of-type span{max-width:20ch}
+ .totals small{font-size:12px}
+ .grupo .totals{padding-inline:0}
+}
+@media(max-width:695px){
+ .hero .scene.next{object-position:90% 28%}
+}
+@media(max-width:680px){
+ .portfolio.carousel .portfolio-top{display:block;margin-bottom:20px}
+ .portfolio.carousel .project-photo{aspect-ratio:1.32}
+ .portfolio.carousel .project{animation-name:enlarge-view}
+ .portfolio.carousel .project-name{font-size:clamp(21px,5.6vw,28px)}
+ .portfolio.carousel{padding-bottom:32px}
+ .portfolio.carousel .project-btn{touch-action:pan-y pinch-zoom}
+}
